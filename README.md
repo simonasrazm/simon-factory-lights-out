@@ -60,6 +60,10 @@ Ask your agent to start an SFLO factory and describe what to build. Examples:
 
 The pipeline runs automatically. Scout picks the right agents, gates enforce quality, and the configured runtime keeps the flow moving until done or escalated.
 
+### Related agent skills
+
+SFLO is the full multi-agent factory for substantial builds. For smaller work, the [Agent Skills collection](https://github.com/simonasrazm/skills) provides Dig Deeper, Smart Shot, Fast Shot, SFLO Quick and Skill Compressor as individually installable workflows. The [first-party catalogue](https://finallydone.ai/skills/) explains when each one is useful and provides Markdown and a machine-readable index.
+
 ### Factories
 
 Each CLI run gets its own factory directory under `.sflo/`, named from the prompt or from `--factory NAME`. This lets multiple factories run in parallel against the same project without sharing `state.json`, locks, logs, or gate artifacts.
