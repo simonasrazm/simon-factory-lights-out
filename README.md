@@ -1,5 +1,7 @@
 # SFLO — Simon Factory Lights Out
 
+Note: [SFLO Waydriver](https://github.com/simonasrazm/skills) delivers much better than this option. Give it a try. But you will have to install whole skills repo.
+
 A gated pipeline protocol for building software with AI agents. Six sequential stages — each producing a required artifact. No artifact, no progress. No skipping.
 
 ```mermaid
